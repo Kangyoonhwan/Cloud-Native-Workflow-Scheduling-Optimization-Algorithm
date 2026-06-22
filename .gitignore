@@ -1,0 +1,50 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data files
+*.csv
+*.pkl
+*.edgelist
+*.ilp
+*.lp
+*.xlsx
+
+# Data directories
+big size data/
+huge size data/
+medium size data/
+small size data/
+edgelists/
+
+# Generated model/graph files
+dag_batch*
+model.ilp
+infeasible_model.ilp
+constraints.lp
+model_Vivek
+untitled
+
+# Files without extension (old exports)
+CG_Without x, only psi, 6.13
+MILP 3.18
+
+# Untitled temporary notebooks
+Untitled.ipynb
+Untitled1.ipynb
+Untitled2.ipynb
+Untitled3.ipynb
+Untitled4.ipynb
+Untitled5.ipynb
+Untitled6.ipynb
+Untitled Folder/
+Untitled Folder 2/
+
+# Jupyter duplicate notebooks (-CopyN pattern)
+*-Copy1.ipynb
+*-Copy2.ipynb
+*-Copy3.ipynb
+*-Copy4.ipynb
